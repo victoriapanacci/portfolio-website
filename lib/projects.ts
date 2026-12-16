@@ -241,11 +241,11 @@ export const projects: Project[] = [
   {
     slug: 'epro',
     index: '01',
-    title: 'ePRO rebuild: doubling questionnaire completion for participants over 60',
+    title: 'ePRO concept redesign: a daily questionnaire designed for participants over 60',
     shortTitle: 'ePRO',
-    category: '0-1 / Regulated Clinical Research / Design & Product Management',
+    category: 'Concept / Regulated Clinical Research / Design & Product Management',
     description:
-      'Rebuilding a legacy ePRO app as a native iOS product for study participants over 60. Completion went from 40% to 80%.',
+      'A concept redesign of a legacy ePRO app as a native iOS product for study participants over 60. I worked on the real product at Axiom, then designed the version I would have built on my own time.',
     // The card is a working before/after slider over the entry summary. The
     // two layers, and fifteen still alternatives (v01 to v15), live in
     // /public/work/epro/covers, built by scripts/epro-cover.
@@ -256,26 +256,28 @@ export const projects: Project[] = [
       },
       after: {
         src: '/work/epro/covers/wipe-after.webp',
-        alt: 'After: the rebuilt Your evening diary review, marked Submitted 7:30 pm and editable until tomorrow, with answers grouped under How you feel and symptom rings for pain, nausea and overall.',
+        alt: 'After: my redesigned Your evening diary review, marked Submitted 7:30 pm and editable until tomorrow, with answers grouped under How you feel and symptom rings for pain, nausea and overall.',
       },
       width: 1920,
       height: 1280,
     },
     caseStudy: {
-      summary:
-        'Four in ten participants finished the daily questionnaire. Nobody knew that, because nobody had counted. I counted, and then I rebuilt the app.',
+      summary: [
+        'This is a concept. I worked on the ePRO product at Axiom, a clinical trial software company. The real product was under NDA and heavily constrained, so on my own time I took the same requirements and regulatory constraints and designed the version I would have built.',
+        'Four in ten participants finished the daily questionnaire. Nobody knew that, because nobody had counted. I counted, and then I designed what the app should have been.',
+      ],
       meta: [
         {
           label: 'Role',
           value:
-            'Product Designer and Product Manager. Sole designer on a team of 12 PMs; also ran participant training. DribbleCollect*',
-          note: '*DribbleCollect isn’t a real company. This work comes from a real project under NDA. The client name is the only thing that changed.',
+            'Product Designer and Product Manager on the real ePRO product at Axiom. Sole designer on a team of 12 PMs; also ran participant training. The concept is my own work, on my own time.',
+          note: 'The real product was under NDA. The screens and prototype here are my concept, not the product that shipped.',
         },
         {
-          label: 'Result',
-          value: 'Completion 40% → 80%. Error-free entries 60% → 95%. Support tickets down by half.',
+          label: 'Status',
+          value: 'Concept. Designed and prototyped on my own time.',
         },
-        { label: 'Platform', value: 'Native iOS (SwiftUI), site-issued iPhones' },
+        { label: 'Proposed platform', value: 'Native iOS (SwiftUI), site-issued iPhones' },
       ],
       heroLayout: 'stacked',
       heroMetaLayout: 'split',
@@ -295,8 +297,8 @@ export const projects: Project[] = [
           media: [
             {
               src: '/work/epro/before-after-summary.webp',
-              alt: 'Before and after of the entry summary. Before: the legacy Confirm Entry Summary screen, a plain two-column list of questions and answers with small Ok and Cancel links in the corner. After: the rebuilt Your evening diary review, marked Submitted 7:30 pm and editable until 7:30 pm tomorrow, with answers grouped under How you feel and symptom rings for pain, nausea and overall.',
-              caption: 'The entry summary, before and after. The legacy screen was pitched and sold to clients exactly like this. Nothing could be read from the database automatically, so every answer was typed in by hand, and the button that completed the entry was easy to lose on the summary screen.',
+              alt: 'Before and after of the entry summary. Before: the legacy Confirm Entry Summary screen, a plain two-column list of questions and answers with small Ok and Cancel links in the corner. After: my redesigned Your evening diary review, marked Submitted 7:30 pm and editable until 7:30 pm tomorrow, with answers grouped under How you feel and symptom rings for pain, nausea and overall.',
+              caption: 'The entry summary: the legacy screen, and my concept. The legacy screen was pitched and sold to clients exactly like this. Nothing could be read from the database automatically, so every answer was typed in by hand, and the button that completed the entry was easy to lose on the summary screen.',
               variant: 'bleed',
             },
           ],
@@ -322,7 +324,7 @@ export const projects: Project[] = [
           heading:
             'Effortless daily completion · Respect the validated instrument · Visible compliance, no nagging · Trust over speed',
           body: [
-            'The colours stayed because a palette change meant a brand review with every live sponsor and retraining people who had just learned the old look. The budget went to components, where the completion problem lived. I’d make the same call.',
+            'I kept the colours. A palette change would have meant a brand review with every live sponsor and retraining people who had just learned the old look. I put the effort into components, where the completion problem lived. I’d make the same call.',
             '> Sponsors kept asking for in-app messaging with coordinators. I asked the coordinators. Immediate no: one more inbox on a job that already had too many. The sponsor saw a feature. The coordinators saw their evening. I sided with the coordinators.',
           ],
         },
@@ -333,12 +335,12 @@ export const projects: Project[] = [
               title: 'The pain scale',
               image: {
                 src: '/work/epro/pain-scale-results.webp',
-                alt: 'Three versions of “How much pain do you have right now?” answered with 7, Quite a lot: a slider labelled finished third, a vertical list from Worst pain 10 to No pain 1 labelled shipped, and a grid of number buttons labelled tied.',
+                alt: 'Three versions of “How much pain do you have right now?” answered with 7, Quite a lot: a slider labelled finished third, a vertical list from Worst pain 10 to No pain 1 labelled as my pick, and a grid of number buttons labelled tied.',
               },
               chose: 'A vertical list of numbers.',
               rejected:
                 'The slider I walked in expecting to pick. Smallest target on the screen, most ways to overshoot it. Finished third with 20 testers, half over 60.',
-              cost: 'Two weeks of live data on the two finalists, which produced a tie. Leadership broke it on taste. Once the data said both worked, taste was the only thing left.',
+              cost: 'Two weeks of live data on the two finalists would be the only way to separate them. I expected a tie, and a tie gets broken on taste. Once the data says both work, taste is the only thing left. [TODO: confirm whether the two-week comparison actually ran, and who broke the tie.]',
               now: 'I’d make the same call.',
             },
             {
@@ -350,13 +352,13 @@ export const projects: Project[] = [
               chose: 'One reminder, a visible open/closed window, a done state that says exactly when the entry counted.',
               rejected:
                 'Escalating reminders and a hard lock at window close. Both sponsor asks. Both would have raised compliance on paper by annoying people into quitting.',
-              cost: 'A harder conversation with sponsors than a “yes.”',
+              cost: 'Saying no to two sponsor asks. Harder than a “yes.”',
               now: 'Test reminder timing per study instead of one default schedule.',
             },
             {
               title: 'Two systems for a year',
-              chose: 'Run old and new in parallel so studies closing within the year didn’t retrain mid-study.',
-              rejected: 'A forced cutover that made the migration chart look clean.',
+              chose: 'Run old and new in parallel, so studies closing within the year wouldn’t retrain mid-study.',
+              rejected: 'A forced cutover that would make the migration chart look clean.',
               cost: 'Two codebases, two training tracks, validation on both, for about a year.',
               now: 'Set the migration cut-off in the contract, so the choice happens at signing.',
             },
@@ -370,30 +372,30 @@ export const projects: Project[] = [
               rejected:
                 'A settings menu of contrast, text size, reduce motion. More flexible, and nobody over 60 was going to find it.',
               cost: 'A second set of component states.',
-              now: 'Almost nobody found the switch alone. When a coordinator or family member turned it on, they kept it. I’d designed accessibility as a setting; it turned out to be a handoff. It belongs in onboarding.',
+              now: 'I designed accessibility as a setting. I now think it is a handoff: a coordinator or family member turns it on, not the participant. It belongs in onboarding.',
             },
           ],
         },
         {
-          kicker: 'What changed',
+          kicker: 'What I would measure',
           body: [
-            '- Completion: 40% → 80%',
-            '- Error-free entries: 60% → 95%',
-            '- New question type: about 10 fewer engineering hours',
-            '- The app went from the slide we skipped in demos to the one we led with',
+            'None of this shipped, so there are no results to report. These are the numbers I would watch if it had.',
+            '- Completion. Four in ten participants finished the daily questionnaire in the legacy app.',
+            '- Error-free entries. Six in ten of those finished without an error.',
+            '- Engineering hours per new question type. About 15, plus 2 of validation.',
           ],
           // The functional prototype lives in /public/work/epro/prototype,
           // exported from the design canvas with its runtime and design system.
           prototype: {
             src: '/work/epro/prototype/index.html',
             title: 'Interactive ePRO prototype: Maria’s evening diary. Tap Start on the diary card to walk through the questionnaire.',
-            caption: 'The prototype is the easy part to show. The part that mattered is how cheap it became to change. Tap Start to answer Maria’s evening diary; the settings gear turns on Easy Mode.',
+            caption: 'The prototype is the easy part to show. The part that matters is how much cheaper a new question type would be to add. Tap Start to answer Maria’s evening diary; the settings gear turns on Easy Mode.',
             aspect: '390 / 844',
           },
         },
         {
           kicker: 'The training room',
-          body: 'The training sessions changed too. The same hands stopped going up. People just answered the question, which was the only thing we had ever asked them to do.',
+          body: 'The real test would be the training room. Every hand that went up was a question the screen should have answered: where do I press, is 10 good or bad, did that save. I designed this so nobody has to ask.',
         },
       ],
     },
@@ -415,7 +417,7 @@ export const projects: Project[] = [
     },
     caseStudy: {
       summary:
-        'Fusion is FDA-regulated clinical-trial software that collects and stores patient data while researching new drugs and devices. Before any of it reaches an external regulatory board, every piece of protected health information (PHI) has to be removed. I designed a new imaging redaction module inside Fusion that turned a slow, manual, error-prone process into an auditable one. It cut review sessions roughly in half while keeping human reviewers in final control.',
+        'Fusion is FDA-regulated clinical-trial software that collects and stores patient data while researching new drugs and devices. Before any of it reaches an external regulatory board, every piece of protected health information (PHI) has to be removed. I designed a new imaging redaction module inside Fusion that turned a slow, manual, error-prone process into an auditable one, with human reviewers in final control.',
       meta: [
         { label: 'Role', value: 'Product Designer, end-to-end ownership' },
         { label: 'Team', value: '1 PD/PM, 2 Engineers, 1 QA' },
@@ -474,8 +476,6 @@ export const projects: Project[] = [
         ],
       },
       metrics: [
-        { value: '50%', label: 'reduction in review session time' },
-        { value: '<1%', label: 'false-negative rate on redaction' },
         { value: '<3', label: 'clicks to review & redact an image' },
         { value: '100%', label: 'auditable actions, on every page' },
       ],
@@ -507,7 +507,7 @@ export const projects: Project[] = [
         },
       ],
       validation: [
-        'The module cut redaction sessions roughly in half and kept the false-negative rate under 1%, with a full audit trail on every page. Because reviewers kept authority at every control point, it earned the confidence of both internal teams and the regulatory boards it had to satisfy.',
+        'The module replaced manual, one-image-at-a-time PHI redaction with a logged, reversible workflow and a full audit trail on every page. Because reviewers kept authority at every control point, it earned the confidence of both internal teams and the regulatory boards it had to satisfy.',
       ],
       learnings: [
         'In a regulated product, trust is a design material. Auditability and reversibility have to be designed in from the first sketch, not bolted on at the end.',
