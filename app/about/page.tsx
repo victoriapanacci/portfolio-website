@@ -39,14 +39,15 @@ const experience = [
     ],
   },
   {
-    role: 'Product Designer (Innovation Associate II)',
-    company: 'Axiom Real-Time Metrics, acquired by Sitero in July 2025',
+    role: 'Product Designer & Product Manager',
+    company: 'Axiom Real-Time Metrics (now Sitero)',
     period: 'April 2022 to September 2025',
     points: [
-      'Translated complex clinical and regulatory workflows into intuitive product experiences, partnering with engineering, QA, and clinical SMEs from discovery through launch',
-      'Led the design and delivery of a first-of-its-kind DICOM redaction workflow, reducing manual review effort by ~50% while meeting regulatory audit requirements',
-      'Drove $15M into the sales pipeline through demos and client communication',
-      'Rebuilt a legacy ePRO experience into a standalone mobile product supported by a scalable design system',
+      'Product manager and designer for Imaging in FDA-regulated clinical trial software, with design work across Core, ePRO, Coding and Reporting. I sourced features from leadership, client requests and my own proposals, then owned prioritization and release scope with engineering and QA.',
+      'Took a DICOM redaction module from client problem to validated release with 2 engineers and 1 QA, replacing manual one-image-at-a-time PHI redaction with a logged, reversible workflow.',
+      'Trained internal teams and clients on the module.',
+      'Scoped and shipped the Core admin panel, and modernized legacy UI where validation budget allowed.',
+      'Ran client demos, discovery calls and trade-show presentations as the product’s subject-matter expert.',
     ],
   },
   {

@@ -166,6 +166,11 @@ export function CaseStudy({ project }: { project: Project }) {
       <header className={`cs-hero shell${stacked ? ' cs-hero--stacked' : ''}`}>
         <div className="cs-hero__copy">
           <SplitHeadline text={project.title} className="cs-title" />
+          {cs.label ? (
+            <Reveal as="p" className="label" immediate delay={0.4}>
+              {cs.label}
+            </Reveal>
+          ) : null}
           <Reveal className="cs-summary lead cs-rich" immediate delay={0.5}>
             <RichText text={cs.summary} />
           </Reveal>
