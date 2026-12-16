@@ -121,8 +121,6 @@ export type CaseStudyStorySection = {
 }
 
 export type CaseStudy = {
-  /** Short label shown directly under the title, e.g. "Concept redesign · Self-initiated". */
-  label?: string
   summary: Prose
   /** Each item may carry a muted `note` rendered beneath its value, e.g. a footnote or how a result was measured. */
   meta: { label: string; value: string; note?: string }[]
@@ -264,7 +262,6 @@ export const projects: Project[] = [
       height: 1280,
     },
     caseStudy: {
-      label: 'Concept redesign · Self-initiated',
       summary: [
         'This is a concept. I worked on the ePRO product at Axiom, a clinical trial software company. The real product was under NDA and heavily constrained, so on my own time I took the same requirements and regulatory constraints and designed the version I would have built.',
         'Four in ten participants finished the daily questionnaire. Nobody knew that, because nobody had counted. I counted, and then I designed what the app should have been.',
@@ -278,7 +275,7 @@ export const projects: Project[] = [
         },
         {
           label: 'Status',
-          value: 'Concept. Designed and prototyped on my own time. Never released.',
+          value: 'Concept. Designed and prototyped on my own time.',
         },
         { label: 'Proposed platform', value: 'Native iOS (SwiftUI), site-issued iPhones' },
       ],
